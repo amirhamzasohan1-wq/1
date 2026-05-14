@@ -1,0 +1,103 @@
+body{
+    margin: 0;
+    height: 100vh;
+
+    background-image: url("hi.jpg");
+    background-size: cover;
+    background-position: center;
+
+    animation: zoom 5s infinite alternate ease-in-out;
+}
+
+@keyframes zoom{
+    0%{
+        background-size: 100%;
+    }
+
+    100%{
+        background-size: 110%;
+    }
+}
+#navbar{
+    text-align: center;
+    padding: 20px;
+}
+
+#navbar a{
+    color: rgb(253, 252, 252);
+    text-decoration: none;
+    margin: 20px;
+    font-size: 18px;
+    transition: 0.1s;
+}
+
+#navbar a:hover{
+    color: cyan;
+}
+
+h1,h2,h3,h4,p,figcaption{
+    text-align: center;
+    margin-top: 20px;
+    color: white;
+}
+
+#myimg{
+    border-radius: 1000000%;
+    border: 10px solid rgb(12, 12, 12);
+    margin-top: 20px;
+    transition: 0.2s;
+    box-shadow: 0px 20px 50px rgb(102, 63, 209);
+    box-shadow: X Y blur color;
+}
+
+#myimg:hover{
+    transform: scale(1.5);
+}
+
+section{
+    background: rgba(0, 0, 0, 0.6);
+    margin: 30px auto;
+    padding: 30px;
+    width: 80%;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0px 10px 30px rgb(102, 63, 209);
+    box-shadow: X Y blur color;
+}
+
+li{
+    margin-top: 10px;
+    color: white;
+}
+
+#withteacher{
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+}
+
+a{
+    color: cyan;
+}
+
+a:hover{
+    color: yellow;
+}
+
+progress,
+meter{
+    width: 300px;
+    height: 30px;
+    display: block;
+    margin: 0px auto;
+}
+#progress{
+    color: black;
+}
+#meter{
+    color: black;
+}
